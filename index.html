@@ -8,174 +8,182 @@
   </head>
 
   <body>
-    <header class="page-header">
-      <nav class="navigation">
-        <a class="navigation-link-logo" href="index.html" aria-current="page">
-          <img class="navigation-img-logo" alt="Маленький логотип Седона" src="images/mini-nav-logo.svg" width="140" height="70.05">
-        </a>
-        <ul class="navigation-list">
-          <li class="navigation-item">
-            <a class="navigation-link navigation-item-current" href="index.html" aria-current="page">Главная</a>
-          </li>
-          <li class="navigation-item">
-            <a class="navigation-link" href="#">О седоне</a>
-          </li>
-          <li class="navigation-item">
-            <a class="navigation-link" href="catalog.html">Гостиницы</a>
-          </li>
-        </ul>
+    <div class="page-container">
+      <header class="page-header">
+        <nav class="navigation">
+          <div class="navigation-container-left">
+            <a class="navigation-link-logo" href="index.html" aria-current="page">
+              <img class="navigation-img-logo" alt="Маленький логотип Седона" src="images/mini-nav-logo.svg" width="140" height="70.05">
+            </a>
+            <ul class="navigation-list">
+              <li class="navigation-item">
+                <a class="navigation-link navigation-item-current" href="index.html" aria-current="page">Главная</a>
+              </li>
+              <li class="navigation-item">
+                <a class="navigation-link" href="#">О седоне</a>
+              </li>
+              <li class="navigation-item">
+                <a class="navigation-link" href="catalog.html">Гостиницы</a>
+              </li>
+            </ul>
+          </div>
+          <div class="navigation-container-right">
+            <ul class="navigation-user-list">
+              <li class="navigation-user-item">
+                <!--ссылка-картинка SVG search-->
+                <a class="navigation-button-link search-icon" href="#">
+                  <span class="visually-hidden">
+                    Поиск
+                  </span>
+                </a>
+              </li>
+              <li class="navigation-user-item">
+                <!--ссылка-картинка SVG favourit с цифрой-->
+                <a class="navigation-button-link favourit-icon" href="#">
+                  <span class="visually-hidden">
+                    Избранное
+                  </span>
+                  <span class="favourit-number">
+                    12
+                  </span>
+                </a>
+              </li>
+              <li class="navigation-user-item">
+                <!--Ссылка на модальное окно Поиска гостиницы-->
+                <a class="button button-small button-brown" href="#">Хочу сюда!</a>
+              </li>
+            </ul>
+          </div>
+        </nav>
+      </header>
 
-        <ul class="navigation-user-list">
-          <li class="navigation-user-item">
-            <!--ссылка-картинка SVG search-->
-            <a class="navigation-button-link search-icon" href="#">
-              <span class="visually-hidden">
-                Поиск
-              </span>
+      <main class="page-main page-main-container">
+        <!--Основной заголовок-->
+        <section class="main-welcome">
+          <h1 class="visually-hidden">Добро пожаловать в Седону</h1>
+          <img class="main-welcome-logo" alt="Welcome to the gorgeous Sedona 'Because the Grand Canyon sucks!'" src="images/main-welcome.svg" width="458" height="352">
+        </section>
+        <!--Список преимуществ-->
+        <section class="advantages">
+          <h2 class="visually-hidden">Преимущества</h2>
+          <p class="advantages-phrase-title">Седона — небольшой городок в Аризоне,<br>заслуживающий большего!</p>
+          <p class="advantages-phrase-description">Рассмотрим причины, по которым Седона круче, чем Гранд-Каньон!</p>
+          <ul class="advantages-list">
+            <li class="advantages-item background-deep">
+              <h3 class="advantages-title text-light">Настоящий городок</h3>
+              <p class="advantages-description text-light">Седона — не аттракцион для туристов, там течёт своя жизнь</p>
+            </li>
+            <li class="advantages-item advantages-photo background-deep">
+              <img class="advantages-decorative-photo" alt="Отель на фоне гор" src="images/decorative-photo-1.jpg" width="800" height="385">
+            </li>
+            <li class="advantages-item background-pale">
+              <h3 class="advantages-title">Небольшая<br>площадь</h3>
+              <p class="advantages-description">Все достопримечательности находятся очень близко</p>
+            </li>
+            <li class="advantages-item background-light">
+              <h3 class="advantages-title">Красивая<br>дорога</h3>
+              <p class="advantages-description">Ехать в Седону из Лас-Вегаса совсем не скучно!</p>
+            </li>
+            <li class="advantages-item background-pale">
+              <h3 class="advantages-title">Мало<br>туристов</h3>
+              <p class="advantages-description">Большинство едет в Гранд Каньон и толпится там</p>
+            </li>
+            <li class="advantages-item advantages-photo background-deep">
+              <img class="advantages-decorative-photo" alt="Горный пейзаж" src="images/decorative-photo-2.jpg" width="800" height="385">
+            </li>
+            <li class="advantages-item background-deep">
+              <h3 class="advantages-title text-light">Там есть<br>мост дьявола</h3>
+              <p class="advantages-description text-light">Да, по нему можно пройти! Если вы осмелитесь, разумеется</p>
+            </li>
+          </ul>
+        </section>
+
+        <!--Услуги-->
+        <section class="services">
+          <h2 class="visually-hidden">Услуги</h2>
+          <p class="services-phrase-title">Приезжайте в Седону отдохнуть в комфорте и уюте!</p>
+          <p class="services-phrase-description">Опытный персонал и качественное обслуживание!</p>
+          <!--Список услуг-->
+          <ul class="services-list">
+            <li class="services-item background-pale house-icon">
+              <h3 class="services-title">Жильё</h3>
+              <p class="services-description">Рекомендуем пожить в настоящем мотеле,<br>всё как в кино!</p>
+            </li>
+            <li class="services-item food-icon">
+              <h3 class="services-title">Еда</h3>
+              <p class="services-description">Всегда заказывайте<br>топовый фирменный бургер, вы не разочаруетесь!</p>
+            </li>
+            <li class="services-item background-pale souvenir-icon">
+              <h3 class="services-title">Сувениры</h3>
+              <p class="services-description">Не только китайского,<br>но и настоящего местного производства!</p>
+            </li>
+          </ul>
+        </section>
+
+        <!--Поиск гостиницы-->
+        <section class="search">
+          <h2 class="visually-hidden">Поиск гостиницы</h2>
+          <p class="search-phrase-title">Заинтересовались?</p>
+          <p class="search-phrase-description">Укажите предполагаемые даты поездки, и мы покажем вам лучшие предложения гостиниц в Седоне</p>
+          <!--Ссылка на модальное окно Поиска гостиницы-->
+          <div class="search_button">
+            <a class="button button-big button-brown" href="#">Поиск гостиницы в Седоне</a>
+          </div>
+        </section>
+
+        <!--Подписка на рассылку-->
+        <section class="subscribe-1">
+          <!--Нужен фон subscribe-background-->
+          <h2 class="visually-hidden">Подписка</h2>
+          <p class="subscribe-phrase-title">Подпишитесь на рассылку</p>
+          <p class="subscribe-phrase-description">Только полезная информация и никакого спама, честное бойскаутское!</p>
+          <form class="subscribe-form" action="https://echo.htmlacademy.ru/" method="post">
+            <label class="visually-hidden" for="subscribe-user-email">Почта</label>
+            <input class="subscribe-field" type="email" name="subscribe-user-email" id="subscribe-user-email" placeholder="Ваш e-mail" required>
+            <button class="button button-big button-blue" type="submit">
+              <span>Подписаться</span>
+            </button>
+          </form>
+        </section>
+      </main>
+
+      <footer class="page-footer">
+
+        <!--Социальные сети-->
+        <ul class="social-list">
+          <li class="social-item">
+            <a class="social-button vk-icon" href="https://vk.com/htmlacademy">
+              <span class="visually-hidden">Vkontakte</span>
             </a>
           </li>
-          <li class="navigation-user-item">
-            <!--ссылка-картинка SVG favourit с цифрой-->
-            <a class="navigation-button-link favourit-icon" href="#">
-              <span class="visually-hidden">
-                Избранное
-              </span>
-              <span class="favourit-number">
-                12
-              </span>
+          <li class="social-item">
+            <a class="social-button tg-icon" href="https://t.me/htmlacademy">
+              <span class="visually-hidden">Telegram</span>
             </a>
           </li>
-          <li class="navigation-user-item">
-            <!--Ссылка на модальное окно Поиска гостиницы-->
-            <a class="button button-small button-brown" href="#">Хочу сюда!</a>
+          <li class="social-item">
+            <a class="social-button yt-icon" href="https://www.youtube.com/user/htmlacademyru">
+              <span class="visually-hidden">Youtube</span>
+            </a>
           </li>
         </ul>
-      </nav>
-    </header>
 
-    <main class="page-main">
-      <!--Основной заголовок-->
-      <section class="main-welcome">
-        <h1 class="visually-hidden">Добро пожаловать в Седону</h1>
-        <img class="main-welcome-logo" alt="Welcome to the gorgeous Sedona 'Because the Grand Canyon sucks!'" src="images/main-welcome.svg" width="458" height="352">
-      </section>
-      <!--Список преимуществ-->
-      <section class="advantages">
-        <h2 class="visually-hidden">Преимущества</h2>
-        <p class="advantages-phrase-title">Седона — небольшой городок в Аризоне,<br>заслуживающий большего!</p>
-        <p class="advantages-phrase-description">Рассмотрим причины, по которым Седона круче, чем Гранд-Каньон!</p>
-        <ul class="advantages-list">
-          <li class="advantages-item background-deep">
-            <h3 class="advantages-title text-light">Настоящий городок</h3>
-            <p class="advantages-description text-light">Седона — не аттракцион для туристов, там течёт своя жизнь</p>
-            <img class="advantages-decorative-photo" alt="Отель на фоне гор" src="images/decorative-photo-1.jpg" width="800" height="385">
-          </li>
-          <li class="advantages-item background-pale">
-            <h3 class="advantages-title">Небольшая<br>площадь</h3>
-            <p class="advantages-description">Все достопримечательности находятся очень близко</p>
-          </li>
-          <li class="advantages-item background-light">
-            <h3 class="advantages-title">Красивая<br>дорога</h3>
-            <p class="advantages-description">Ехать в Седону из Лас-Вегаса совсем не скучно!</p>
-          </li>
-          <li class="advantages-item background-pale">
-            <h3 class="advantages-title">Мало<br>туристов</h3>
-            <p class="advantages-description">Большинство едет в Гранд Каньон и толпится там</p>
-          </li>
-          <li class="advantages-item background-deep">
-            <img class="advantages-decorative-photo" alt="Горный пейзаж" src="images/decorative-photo-2.jpg" width="800" height="385">
-            <h3 class="advantages-title text-light">Там есть<br>мост дьявола</h3>
-            <p class="advantages-description text-light">Да, по нему можно пройти! Если вы осмелитесь, разумеется</p>
-          </li>
-        </ul>
-      </section>
+        <!--Контактный телефон-->
+        <address class="contacts-phone-address">
+          <a class="contacts-phone-number" href="tel:88128121212">+7 (812) 812-12-12</a>
+        </address>
 
-      <!--Услуги-->
-      <section class="services">
-        <h2 class="visually-hidden">Услуги</h2>
-        <p class="services-phrase-title">Приезжайте в Седону отдохнуть в комфорте и уюте!</p>
-        <p class="services-phrase-description">Опытный персонал и качественное обслуживание!</p>
-        <!--Список услуг-->
-        <ul class="services-list">
-          <li class="services-item background-pale house-icon">
-            <h3 class="services-title">Жильё</h3>
-            <p class="services-description">Рекомендуем пожить в настоящем мотеле,<br>всё как в кино!</p>
-          </li>
-          <li class="services-item food-icon">
-            <h3 class="services-title">Еда</h3>
-            <p class="services-description">Всегда заказывайте<br>топовый фирменный бургер, вы не разочаруетесь!</p>
-          </li>
-          <li class="services-item background-pale souvenir-icon">
-            <h3 class="services-title">Сувениры</h3>
-            <p class="services-description">Не только китайского,<br>но и настоящего местного производства!</p>
-          </li>
-        </ul>
-      </section>
-
-      <!--Поиск гостиницы-->
-      <section class="search">
-        <h2 class="visually-hidden">Поиск гостиницы</h2>
-        <p class="search-phrase-title">Заинтересовались?</p>
-        <p class="search-phrase-description">Укажите предполагаемые даты поездки, и мы покажем вам лучшие предложения гостиниц в Седоне</p>
-        <!--Ссылка на модальное окно Поиска гостиницы-->
-        <div class="search_button">
-          <a class="button button-big button-brown" href="#">Поиск гостиницы в Седоне</a>
-        </div>
-      </section>
-
-      <!--Подписка на рассылку-->
-      <section class="subscribe-1">
-        <!--Нужен фон subscribe-background-->
-        <h2 class="visually-hidden">Подписка</h2>
-        <p class="subscribe-phrase-title">Подпишитесь на рассылку</p>
-        <p class="subscribe-phrase-description">Только полезная информация и никакого спама, честное бойскаутское!</p>
-        <form class="subscribe-form" action="https://echo.htmlacademy.ru/" method="post">
-          <label class="visually-hidden" for="subscribe-user-email">Почта</label>
-          <input class="subscribe-field" type="email" name="subscribe-user-email" id="subscribe-user-email" placeholder="Ваш e-mail" required>
-          <button class="button button-big button-blue" type="submit">
-            <span>Подписаться</span>
-          </button>
-        </form>
-      </section>
-    </main>
-
-    <footer class="page-footer">
-
-      <!--Социальные сети-->
-      <ul class="social-list">
-        <li class="social-item">
-          <a class="social-button vk-icon" href="https://vk.com/htmlacademy">
-            <span class="visually-hidden">Vkontakte</span>
+        <!--Ссылка на академию-->
+        <address class="contacts-link-address">
+          <a class="contacts-link-email ha-icon" href="https://htmlacademy.ru/">
+            <span class="visually-hidden">
+              Ссылка на HTML-Академию
+            </span>
           </a>
-        </li>
-        <li class="social-item">
-          <a class="social-button tg-icon" href="https://t.me/htmlacademy">
-            <span class="visually-hidden">Telegram</span>
-          </a>
-        </li>
-        <li class="social-item">
-          <a class="social-button yt-icon" href="https://www.youtube.com/user/htmlacademyru">
-            <span class="visually-hidden">Youtube</span>
-          </a>
-        </li>
-      </ul>
+        </address>
 
-      <!--Контактный телефон-->
-      <address class="contacts-phone-address">
-        <a class="contacts-phone-number" href="tel:88128121212">+7 (812) 812-12-12</a>
-      </address>
-
-      <!--Ссылка на академию-->
-      <address class="contacts-link-address">
-        <a class="contacts-link-email ha-icon" href="https://htmlacademy.ru/">
-          <span class="visually-hidden">
-            Ссылка на HTML-Академию
-          </span>
-        </a>
-      </address>
-
-    </footer>
-
+      </footer>
+    </div>
   </body>
 
 </html>

@@ -29,7 +29,9 @@
   font-display: swap;
 }
 
-
+html {
+  height: 100%;
+}
 
 body {
   font-family: "PT Sans", sans-serif;
@@ -38,7 +40,19 @@ body {
   font-weight: 400;
   font-style: normal;
   color: #000000;
-  background-color: #F2F2F2;
+  background-color: #f2f2f2;
+
+  display: flex;
+  flex-direction: column;
+  min-height: 100%;
+}
+
+/*div-контейнер внутри body*/
+.page-container {
+  margin: 0 auto;
+  width: 1200px;
+  background-color: #ffffff;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.2);
 }
 
 .button {
@@ -86,17 +100,58 @@ body {
 
 /*Хедер*/
 .page-header {
-  color: #000000;
-  background-color: #F2F2F2;
+  min-height: 64px;
+  width: 100%;
 }
 
 /*Навигация - лого SVG*/
-/*
+
 .navigation-link-logo {
-
+  width: 138px;
+  margin-right: 30px;
 }
-*/
 
+/*Навигация-контейнер*/
+.navigation {
+  display: flex;
+  flex-direction: row;
+  width: 1060px;
+  margin: 0 auto;
+  justify-content: space-between;
+}
+.navigation-container-left {
+  display: flex;
+  flex-direction: row;
+  width: 507px;
+  /*margin-left: 70px;*/
+}
+.navigation-container-right {
+  display: flex;
+  flex-direction: row;
+  width: 268px;
+  /*margin-right: 70px;*/
+}
+.navigation-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+}
+.navigation-item {
+  padding: 20px 16px;
+}
+.navigation-item-current {
+  border-bottom: 2px solid #756257;
+}
+.navigation-user-item {
+  padding: 20px 16px;
+}
+.navigation-user-list{
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+}
 .navigation-link {
   font-size: 20px;
   line-height: 24px;
@@ -119,17 +174,22 @@ body {
   background-image: url("../images/search.svg");
   background-repeat: no-repeat;
   background-position: center;
-  background-size: 18 18;
+  background-size: 18px 18px;
 }
 .favourit-icon {
   background-image: url("../images/favourit.svg");
   background-repeat: no-repeat;
   background-position: center;
-  background-size: 18 17;
+  background-size: 18px 17px;
 }
 
 
 /*Main (page-main)*/
+/*class-контейнер для всего в main - sticky footer*/
+.page-main-container {
+  flex-grow: 1;
+}
+
 /*Основная картинка (page-main)*/
 .main-welcome {
   background-image: url("../images/main-welcome_divider.svg"), url("../images/main-background.jpg");
@@ -137,6 +197,11 @@ body {
   background-repeat: no-repeat;
   background-position: left bottom, left top;
   background-color: #82B3D3;
+  min-height: 485px;
+}
+.main-welcome-logo {
+  display: block;
+  margin: 0 auto;
 }
 
 /*Преимущества*/
@@ -158,6 +223,9 @@ body {
 }
 
 /*Список преимуществ с картинками*/
+/*.advantages {
+  min-height: 1155px;
+}*/
 /*Учесть что часть черными буква, а часть белыми на разных цветах фона*/
 .advantages-title {
   font-size: 24px;
@@ -166,6 +234,8 @@ body {
   text-align: center;
   color: inherit;
   text-transform: uppercase;
+  margin: 0;
+  padding: 0;
 }
 .advantages-description {
   font-size: 18px;
@@ -173,7 +243,32 @@ body {
   font-weight: 400;
   text-align: center;
   color: #333333;
+  margin: 0;
+  padding: 0;
 }
+.advantages-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  flex-wrap: wrap;
+  min-height: 1155px;
+}
+/*.advantages-decorative-photo {
+  display: block;
+}*/
+.advantages-item {
+  width: 400px;
+  min-height: 385px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.advantages-photo {
+  width: 800px;
+  min-height: 385px;
+}
+
 
 /*Белый текст преимуществ*/
 .text-light {
@@ -217,6 +312,8 @@ body {
   text-align: center;
   color: inherit;
   text-transform: uppercase;
+  margin: 0;
+  padding: 0;
 }
 .services-description {
   font-size: 18px;
@@ -224,24 +321,39 @@ body {
   font-weight: 400;
   text-align: center;
   color: #333333;
+  margin: 0;
+  padding: 0;
+}
+.services-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+  min-height: 385px;
+}
+.services-item {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  width: 400px;
 }
 .house-icon {
   background-image: url("../images/house.svg");
   background-repeat: no-repeat;
   background-position: center;
-  background-size: 75 72;
+  background-size: 75px 72px;
 }
 .food-icon {
   background-image: url("../images/food.svg");
   background-repeat: no-repeat;
   background-position: center;
-  background-size: 74 70;
+  background-size: 74px 70px;
 }
 .souvenir-icon {
   background-image: url("../images/food.svg");
   background-repeat: no-repeat;
   background-position: center;
-  background-size: 64 76;
+  background-size: 64px 76px;
 }
 
 
@@ -297,6 +409,20 @@ body {
 }
 
 /*Футер*/
+.page-footer {
+  min-height: 120px;
+  display: flex;
+  justify-content: space-between;
+  width: 1060px;
+  margin: 0 auto;
+  align-items: center;
+}
+.social-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+}
 /*Социальные сети*/
 .social-button {
   text-align: center;
@@ -355,6 +481,10 @@ body {
   color: #ffffff;
   background-color: #82B3D3;
 }
+.page-main-inner-group-container {
+  width: 1060px;
+  margin: 0 auto;
+}
 /*Основной заголовок*/
 .page-main-inner-header-title {
   font-size: 60px;
@@ -365,6 +495,12 @@ body {
 }
 
 /*Хлебные крошки*/
+.breadcrumbs-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  display: flex;
+}
 /*Кнопка SVG*/
 .home-icon {
   background-image: url("../images/home.svg");
@@ -382,7 +518,19 @@ body {
   text-transform: none;
 }
 
-/*Фильтры навигации*/
+/*Фильтры гостиниц*/
+.catalog-filter-form {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-around;
+  align-items: center;
+}
+.catalog-filter-button-group {
+  display: flex;
+  flex-direction: column;
+  flex-wrap: wrap;
+  align-items: stretch;
+}
 .catalog-filter-title {
   font-size: 20px;
   line-height: 24px;
@@ -405,6 +553,10 @@ body {
 }
 
 /*Сортировка гостиниц*/
+.catalog-sorter {
+  width: 1060px;
+  margin: 0 auto;
+}
 /*Найдено гостиниц*/
 .catalog-filter-result {
   font-size: 30px;
@@ -415,6 +567,9 @@ body {
 }
 
 /*Форма и режимы сортировки*/
+.catalog-sorter-group {
+  display: flex;
+}
 .catalog-sorter-combobox {
   color:#333333;
   font-family: inherit;
@@ -426,8 +581,7 @@ body {
   text-decoration: none;
 }
 .catalog-view-button-used {
-  color: #ffffff;
-  background-color: #000000;
+  border: 2px solid #333333;
 }
 .view-card-icon {
   background-image: url("../images/view-card.svg");
@@ -449,6 +603,14 @@ body {
 }
 
 /*Карточки гостиниц*/
+.catalog-hotel-list {
+  display: flex;
+  flex-wrap: wrap;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+
+}
 .catalog-hotel-card-link {
   color: inherit;
   text-decoration: none;
@@ -480,6 +642,12 @@ body {
 
 
 /*Пагинация*/
+.pagination-hotel-list {
+  display: flex;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
 .pagination-hotel-link {
   color: #ffffff;
   background-color: #82B3D3;
