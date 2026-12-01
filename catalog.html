@@ -19,7 +19,7 @@
               <a class="navigation-link" href="index.html">Главная</a>
             </li>
             <li class="navigation-item">
-              <a class="navigation-link" href="#">О седоне</a>
+              <a class="navigation-link" href="#">О Седоне</a>
             </li>
             <li class="navigation-item">
               <a class="navigation-link navigation-item-current" href="catalog.html" aria-current="page">Гостиницы</a>
@@ -107,7 +107,7 @@
               </fieldset>
 
               <fieldset class="catalog-filter-group">
-                <legend class="catalog-filter-title">Тип жилья:</legend>
+                <legend class="catalog-filter-title">Тип Жилья:</legend>
                 <ul class="catalog-filter-list">
                   <li class="catalog-filter-item">
                     <label class="catalog-control">
@@ -133,10 +133,28 @@
               <!--Посмотреть как сделать ползунок-->
               <fieldset class="catalog-filter-group">
                 <legend class="catalog-filter-title">Стоимость, ₽:</legend>
-                <label for="price-from-start">От</label>
-                <input class="catalog-filter-price" type="number" id="price-from-start" name="catalog-filter-price-from" min="0" max="9000" placeholder="0">
-                <label for="price-to-end">До</label>
-                <input class="catalog-filter-price" type="number" id="price-to-end" name="catalog-filter-price-to" min="1" max="9000" placeholder="9000">
+                <div class="catalog-filter-price-wrapper">
+                  <div class="price-wrapper-start">
+                    <label class="price-from" for="price-from-start">от</label>
+                    <input class="catalog-filter-price" type="number" id="price-from-start" name="catalog-filter-price-from" min="0" max="9000" placeholder="0" value="0">
+                  </div>
+                  <div class="price-wrapper-end">
+                    <label class="price-to" for="price-to-end">до</label>
+                    <input class="catalog-filter-price" type="number" id="price-to-end" name="catalog-filter-price-to" min="1" max="9000" placeholder="9000" value="9000">
+                  </div>
+                </div>
+                <div class="catalog-filter-price-range">
+                  <div class="range-scale">
+                    <div class="range-bar" style="left: 1px; width: 226px">
+                      <button class="range-toggle toggle-min">
+                        <span class="visually-hidden">Изменить минимальную цену</span>
+                      </button>
+                      <button class="range-toggle toggle-max">
+                        <span class="visually-hidden">Изменить максимальную цену</span>
+                      </button>
+                    </div>
+                  </div>
+                </div>
               </fieldset>
 
               <div class="catalog-filter-button-group">
@@ -312,7 +330,7 @@
           <p class="subscribe-phrase-description">Только полезная информация и никакого спама, честное бойскаутское!</p>
           <form class="subscribe-form" action="https://echo.htmlacademy.ru/" method="post">
             <label class="visually-hidden" for="subscribe-user-email">Почта</label>
-            <input class="subscribe-field" type="email" name="subscribe-user-email" id="subscribe-user-email" placeholder="  Ваш e-mail" required>
+            <input class="subscribe-field" type="email" name="subscribe-user-email" id="subscribe-user-email" placeholder="Ваш e-mail" required>
             <button class="button button-big button-blue" type="submit">
               <span>Подписаться</span>
             </button>
