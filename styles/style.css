@@ -48,6 +48,7 @@ body {
   display: flex;
   flex-direction: column;
   min-height: 100%;
+  min-width: 1280px;
 }
 
 /*div-контейнер внутри body*/
@@ -226,7 +227,7 @@ body {
   padding: 0;
   margin-right: 28px; /*30px p-perfect 28px*/
   margin-bottom: -6px;
-  display: inline-flex;  /* убирает инлайновый зазор вокруг img */
+  display: inline-flex;
 }
 
 .navigation-list {
@@ -236,6 +237,7 @@ body {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
+  max-width: 350px;
 }
 
 .navigation-link {
@@ -248,12 +250,18 @@ body {
 
   display: block;
   padding: 20px 16px; /*20px = 18px + 2px border*/
+
+  position: relative;
 }
 
-.navigation-item-current {
-  text-decoration: underline solid #756257;
-  text-decoration-thickness: 2px;
-  text-underline-offset: 23px;
+.navigation-link-current::after {
+  position: absolute;
+  right: 15px;
+  bottom: -1px;
+  left: 15px;
+  height: 2px;
+  background-color: #756257;
+  content: "";
 }
 
 .navigation-user-list{
@@ -264,6 +272,7 @@ body {
   display: flex;
   flex-wrap: wrap;
   align-items: center;
+  max-width: 270px;
 }
 .navigation-user-item {
   position: relative;
@@ -365,7 +374,8 @@ body {
 
   margin: 0 auto;
   margin-top: 69px;
-  max-width: 620px;
+  max-width: 630px; /*620px В FireFox 630px ?*/
+
 }
 .advantages-phrase-description {
   font-size: 22px;
@@ -377,7 +387,7 @@ body {
   margin: 0 auto;
   margin-top: 25px;
   margin-bottom: 90px;
-  max-width: 651px;
+  max-width: 661px; /*651px В FireFox 661px ?*/
 }
 
 /*Список преимуществ с картинками*/
@@ -390,6 +400,8 @@ body {
   display: flex;
   flex-wrap: wrap;
   min-height: 1155px;
+
+  justify-content: center;
 }
 .advantages-item {
   width: 400px;
@@ -398,6 +410,7 @@ body {
   display: flex;
   flex-direction: column;
   justify-content: center;
+  flex-grow: 1;
 }
 .advantages-title {
   font-size: 24px;
@@ -436,13 +449,13 @@ body {
 
   margin: 0 auto;
   margin-bottom: 102px;
-  max-width: 230px;
+  max-width: 240px; /*230px В FireFox 240px ?*/
 }
 .advantages-photo {
   width: 800px;
   min-height: 385px;
 }
-.advantages-list .advantages-item:nth-child(n+3):nth-child(-n+5) .advantages-description {
+.advantages-item:nth-child(n+3):nth-child(-n+5) .advantages-description {
   margin-bottom: 112px;
 }
 .advantages-decorative-photo {
@@ -527,29 +540,33 @@ body {
   display: flex;
   flex-wrap: wrap;
   min-height: 385px;
+
+  justify-content: center;
 }
 .services-item {
   display: flex;
   flex-direction: column;
   justify-content: center;
   width: 400px;
+
+  flex-grow: 1;
 }
 .house-icon {
   background-image: url("../images/house.svg");
   background-repeat: no-repeat;
-  background-position: 162.5px 81px;
+  background-position: 50% 26%; /*162.5px 81px;*/
   background-size: 75px 72px;
 }
 .food-icon {
   background-image: url("../images/food.svg");
   background-repeat: no-repeat;
-  background-position: 162.5px 81px;
+  background-position: 50% 26%; /*162.5px 81px;*/
   background-size: 74px 70px;
 }
 .souvenir-icon {
   background-image: url("../images/souvenir.svg");
   background-repeat: no-repeat;
-  background-position: 168px 81px;
+  background-position: 50% 25%; /* 168px 81px; */
   background-size: 64px 76px;
 }
 
@@ -608,7 +625,7 @@ body {
   margin: 0 auto;
   padding-top: 96px;
   padding-bottom: 20px;
-  max-width: 404px;
+  max-width: 414px; /*404px В FireFox 414px ?*/
 }
 .subscribe-phrase-description {
   font-size: 22px;
@@ -652,11 +669,14 @@ body {
 .subscribe-form .button {
   border: none;
   padding: 0;
+  padding-right: 50px;
+  padding-left: 50px;
 
   border-top-left-radius: 0;
   border-bottom-left-radius: 0;
 
   min-width: 232px;
+  max-width: 250px;
   min-height: 52px;
 }
 
@@ -669,7 +689,7 @@ body {
 
   width: 1060px;
   margin: 0 auto;
-  /* padding-top: 5px; */
+
   align-items: center;
 }
 /*Социальные сети*/
@@ -680,6 +700,7 @@ body {
   list-style: none;
   display: flex;
   flex-wrap: wrap;
+  max-width: 145px;
 }
 .contacts-link{
   position: relative;
@@ -699,7 +720,7 @@ body {
   left: 0;
   margin: auto;
 }
-/*Стили иконок при взаимодействии - почему не .social-icon ?*/
+/*Стили иконок при взаимодействии*/
 /*------------------------------*/
 .contacts-link:hover {
   color: #68A2CA;
@@ -720,6 +741,7 @@ body {
 /*Телефон-ссылка*/
 .contacts-phone-address {
   padding-top: 10px;
+  max-width: 720px;
 }
 .contacts-phone-number {
   font-size: 40px;
@@ -894,14 +916,6 @@ body {
   align-items: center;
 }
 
-.field-count-group .guests-field:first-child .guests-label{
-  padding-right: 46px;
-}
-.field-count-group .guests-field:last-child .guests-label{
-  padding-right: 85px;
-  position: relative;
-}
-
 .date-label {
   padding: 0;
   margin: 0;
@@ -1031,6 +1045,16 @@ body {
   font-size: 20px;
   line-height: 24px;
   font-weight: 700;
+
+  position: relative;
+}
+
+.guests-label[for="adults"] {
+  padding-right: 46px;
+}
+
+.guests-label[for="childrens"] {
+  padding-right: 85px;
 }
 
 /*------Тултип---------*/
@@ -1099,10 +1123,12 @@ body {
   width: 40px;
   cursor: pointer;
 }
+/*------Доп.классы для + и - кнопок----*/
 /* .counter-minus {
 }
 .counter-plus {
 } */
+
 .text-minus,.text-plus {
   display: inline-flex;
   align-items: center;
@@ -1321,6 +1347,7 @@ body {
   padding: 0;
   border: 0;
   margin-right: 70px;
+  max-width: 151px;
 }
 .catalog-filter-group:nth-child(2) {
   margin-right: 150px;  /*140px p-perfect */
@@ -1347,6 +1374,8 @@ body {
   padding: 0;
   padding-top: 56px;
   min-height: 104px;
+
+  max-width: 180px;
 }
 .catalog-filter-title {
   font-size: 20px;
@@ -1450,8 +1479,6 @@ body {
   min-height: 36px;
 }
 
-/*Ползунок стоимости*/
-
 /*Стили иконок при взаимодействии*/
 /*------------------------------*/
 .catalog-control:hover {
@@ -1488,6 +1515,7 @@ body {
   box-shadow: 0 0 0 3px #83B3D3;
 }
 /*------------------------------*/
+
 
 /*-------Фильтр цены отеля (от-до)------*/
 .catalog-filter-price-wrapper {
@@ -1591,7 +1619,6 @@ body {
 }
 .toggle-min {
   top: -8px;
-  /* left: -10px; */
 }
 .toggle-max {
   top: -8px;
@@ -1608,13 +1635,9 @@ body {
 }
 .price-wrapper-start:focus-within {
   background: #E5E5E5;
- /*  outline: none;
-  box-shadow: 0 0 0 3px #83B3D3; */
 }
 .price-wrapper-end:focus-within {
   background: #E5E5E5;
-  /* outline: none;
-  box-shadow: 0 0 0 3px #83B3D3; */
 }
 .price-wrapper-start:has(:focus-visible) {
   box-shadow: 0 0 0 3px #83B3D3;
@@ -1626,9 +1649,7 @@ body {
 .range-toggle:active{
   outline: 2px solid #83B3D3;
 }
-/* .range-toggle:focus {
-  outline: 3px solid #83B3D3;
-} */
+
 .range-toggle:focus-visible {
   outline: 3px solid #83B3D3;
 }
@@ -1675,9 +1696,7 @@ body {
   position: relative;
   display: inline-block;
 
-  /* margin: 0; */
   margin-right: 70px;
-  /* padding: 0; */
 
   min-width: 292px;
   min-height: 49px;
@@ -1686,7 +1705,7 @@ body {
 .catalog-sorter-wrapper .catalog-sorter-combobox {
   width: 100%;
   height: 100%;
-  padding: 13px 10px 13px 20px; /* справа место под стрелку */
+  padding: 13px 10px 13px 20px;
 
   font-size: 18px;
   line-height: 21px;
@@ -1701,8 +1720,6 @@ body {
 
   /* убираем нативную стрелку во всех браузерах */
   appearance: none;
-  /* -webkit-appearance: none;
-  -moz-appearance: none; */
 }
 
 .catalog-sorter-wrapper::after {
@@ -1722,9 +1739,7 @@ body {
 .catalog-sorter-combobox:hover{
   border: 2px solid #68A2CA;
 }
-/* .catalog-sorter-combobox:active{
-  color: rgba(255, 255, 255, 0.3);
-} */
+
 .catalog-sorter-combobox:focus{
   outline: none;
   border: 2px solid #68A2CA;
@@ -1742,6 +1757,25 @@ body {
 }
 /*-------------------------------*/
 
+/*Список видом отображения карточек отелей*/
+.catalog-view-list {
+  margin: 0;
+  padding: 0;
+
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+
+  list-style: none;
+
+  max-width: 160px;
+}
+
+.catalog-view-item {
+  margin-right: 8px;
+  box-sizing: border-box;
+}
+
 .catalog-view-button {
   color: inherit;
   text-decoration: none;
@@ -1749,7 +1783,6 @@ body {
   display: block;
 
   margin: 0;
-  margin-right: 8px;
   padding: 0;
 
   border: 2px solid #E5E5E5;
@@ -1758,9 +1791,13 @@ body {
   width: 44px;
   height: 44px;
 }
-.catalog-sorter-group .view-list-icon {
+.catalog-view-list .catalog-view-item:nth-child(3n) {
   margin-right: 0;
 }
+.catalog-view-item:nth-child(n+4) {
+  margin-top: 8px;
+}
+
 .catalog-view-button-used {
   border: 2px solid #333333;
 }
@@ -1825,7 +1862,7 @@ body {
 .catalog-hotel-item {
   display: grid;
   grid-template-columns: 140px 20px 140px;
-  grid-template-rows: 212px min-content min-content 36px 16px 36px;
+  grid-template-rows: 212px min-content min-content min-content 16px min-content;
   padding: 20px;
 
   border-radius: 4px;
@@ -1916,7 +1953,7 @@ body {
 /*Число звёзд и кнопки 2 шт*/
 .catalog-hotel-card-stars {
   background-image: url("../images/star_6px.svg");
-  background-repeat: repeat;        /* повторять по обеим осям */
+  background-repeat: repeat;
   background-size: 24px 17px;
   background-position: 0 0;
 
@@ -1973,8 +2010,15 @@ body {
   margin-top: 40px;
   margin-bottom: 60px;
 }
+.pagination-hotel-item {
+  min-width: 60px;
+  max-width: 120px;
+}
+.pagination-hotel-item:nth-child(n+16) {
+  margin-top: 8px;
+}
 .pagination-hotel-item:not(:last-child) {
-  margin-right: 9px;
+  margin-right: 8px;
 }
 .pagination-hotel-link {
   color: #ffffff;
@@ -1985,6 +2029,9 @@ body {
   box-sizing: border-box;
   padding: 12px 24px;
 
+  min-width: 50px;
+  min-height: 50px;
+
   border-radius: 4px;
 }
 .pagination-hotel-item:has(.pagination-Х) {
@@ -1994,7 +2041,7 @@ body {
   padding: 12px 21px;
 }
 .pagination-last {
-  padding: 12px 20px;
+  padding: 12px 18px;
 }
 .pagination-number {
   font-size: 20px;
