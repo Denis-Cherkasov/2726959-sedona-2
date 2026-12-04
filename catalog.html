@@ -10,7 +10,7 @@
 
   <body>
     <div class="page-container">
-      <header class="page-header">
+      <header class="page-header" data-test="header">
         <nav class="navigation">
           <a class="navigation-link-logo" href="index.html">
             <img class="navigation-img-logo" alt="Маленький логотип Седона" src="images/mini-nav-logo.svg" width="140" height="70">
@@ -54,7 +54,7 @@
         </nav>
       </header>
 
-      <main class="page-main-inner page-main-container">
+      <main class="page-main-inner page-main-container" data-test="main">
         <div class="page-main-inner-group">
           <header class="page-main-inner-header">
             <h1 class="page-main-inner-header-title">Гостиницы Седоны</h1>
@@ -79,7 +79,7 @@
           </header>
 
           <!--Фильтры гостиниц-->
-          <section class="catalog-filter">
+          <section class="catalog-filter" data-test="filter">
             <h2 class="visually-hidden">Фильтры гостиниц</h2>
             <form class="catalog-filter-form" action="https://echo.htmlacademy.ru/" method="get">
 
@@ -171,7 +171,7 @@
           </section>
         </div>
 
-        <section class="catalog-sorter">
+        <section class="catalog-sorter" data-test="catalog">
           <div class="catalog-sorter-group">
             <!--Результат фильтров-->
             <h2 class="catalog-filter-result">Найдено гостиниц: 38</h2>
@@ -331,7 +331,7 @@
 
         </section>
 
-        <section class="subscribe-2">
+        <section class="subscribe-2" data-test="subscribe">
           <h2 class="visually-hidden">Подписка</h2>
           <p class="subscribe-phrase-title">Подпишитесь на рассылку</p>
           <p class="subscribe-phrase-description">Только полезная информация и никакого спама, честное бойскаутское!</p>
@@ -345,7 +345,7 @@
         </section>
       </main>
 
-      <footer class="page-footer">
+      <footer class="page-footer" data-test="footer">
 
         <!--Социальные сети-->
         <ul class="social-list">
